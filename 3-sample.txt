@@ -1,0 +1,1 @@
+Machine learning is a part of artificial intelligence. Machine learning models learn patterns from data. Good data matters more than complex models. Many students start with simple models and grow from there. Python is the most popular language for machine learning.
